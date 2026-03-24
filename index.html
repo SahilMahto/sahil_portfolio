@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Raj | Aspiring Cloud Engineer</title>
+    <meta name="description" content="Portfolio of Sahil Raj – Aspiring Cloud Engineer, B.Tech CSE student skilled in AWS, Python, Java, C++ and modern web technologies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Floating Cloud Particles -->
+    <div id="particles-container" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-cloud"></i></span>
+                <span class="logo-text">Sahil<span class="logo-accent">Raj</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-animation">
+            <div class="cloud cloud-1"><i class="fas fa-cloud"></i></div>
+            <div class="cloud cloud-2"><i class="fas fa-cloud"></i></div>
+            <div class="cloud cloud-3"><i class="fas fa-cloud"></i></div>
+            <div class="server-rack server-1"><i class="fas fa-server"></i></div>
+            <div class="server-rack server-2"><i class="fas fa-database"></i></div>
+            <div class="cloud cloud-4"><i class="fas fa-cloud"></i></div>
+            <div class="server-rack server-3"><i class="fas fa-network-wired"></i></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting animate-on-scroll">Hello, I'm</p>
+                <h1 class="hero-name animate-on-scroll">Sahil Raj</h1>
+                <div class="hero-title-wrapper animate-on-scroll">
+                    <span class="hero-title-line"></span>
+                    <h2 class="hero-title">Aspiring Cloud Engineer</h2>
+                    <span class="hero-title-line"></span>
+                </div>
+                <p class="hero-description animate-on-scroll">Building scalable cloud solutions &amp; crafting modern web experiences.</p>
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i> View Projects
+                    </a>
+                    <a href="resume.pdf" download class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Resume
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image animate-on-scroll">
+                <div class="profile-ring">
+                    <div class="profile-ring-orbit">
+                        <span class="orbit-dot"><i class="fab fa-aws"></i></span>
+                        <span class="orbit-dot"><i class="fab fa-python"></i></span>
+                        <span class="orbit-dot"><i class="fab fa-java"></i></span>
+                        <span class="orbit-dot"><i class="fas fa-database"></i></span>
+                    </div>
+                    <img src="./profile.jpeg" alt="Sahil Raj – Aspiring Cloud Engineer" class="profile-photo">
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p>I'm <strong>Sahil Raj</strong>, a passionate Computer Science Engineering student at <strong>Lovely Professional University, Punjab</strong>, with a strong interest in <strong>Cloud Computing, DevOps, and scalable distributed systems</strong>.</p>
+                    <p>I love solving real-world problems by leveraging modern cloud services and infrastructure-as-code practices. With hands-on experience in <strong>AWS services</strong> including EC2, S3, IAM, Lambda, and VPC, I'm building a solid foundation in cloud architecture and deployment strategies.</p>
+                    <p>My goal is to design, deploy, and manage highly available, fault-tolerant systems that power tomorrow's digital experiences. I thrive on continuous learning, adapting quickly to emerging technologies, and contributing to collaborative development teams.</p>
+                </div>
+                <div class="about-info animate-on-scroll">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="info-details">
+                            <h3>Education</h3>
+                            <p>B.Tech in CSE</p>
+                            <span>Lovely Professional University</span>
+                            <span class="info-badge">CGPA: 7.0</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-details">
+                            <h3>Location</h3>
+                            <p>Punjab, India</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-cloud"></i></div>
+                        <div class="info-details">
+                            <h3>Focus Area</h3>
+                            <p>Cloud Engineering &amp; DevOps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <!-- Technical Skills -->
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-code"></i> Skills</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-card-grid animate-on-scroll">
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fab fa-python"></i></div>
+                    <span class="skill-card-name">Python</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-code"></i></div>
+                    <span class="skill-card-name">C++</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fab fa-java"></i></div>
+                    <span class="skill-card-name">Java</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-copyright"></i></div>
+                    <span class="skill-card-name">C</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-cogs"></i></div>
+                    <span class="skill-card-name">DSA</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fab fa-aws"></i></div>
+                    <span class="skill-card-name">AWS</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fab fa-html5"></i></div>
+                    <span class="skill-card-name">HTML</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fab fa-css3-alt"></i></div>
+                    <span class="skill-card-name">CSS</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-database"></i></div>
+                    <span class="skill-card-name">MySQL</span>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="section-header animate-on-scroll" style="margin-top: 60px;">
+                <h2 class="section-title">Soft Skills</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="soft-skills-card-grid animate-on-scroll">
+                <div class="skill-card soft-skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-star"></i></div>
+                    <span class="skill-card-name">Leadership and Influence</span>
+                </div>
+                <div class="skill-card soft-skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-lightbulb"></i></div>
+                    <span class="skill-card-name">Problem-Solving and Critical Thinking</span>
+                </div>
+                <div class="skill-card soft-skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-users"></i></div>
+                    <span class="skill-card-name">Collaboration and Teamwork</span>
+                </div>
+                <div class="skill-card soft-skill-card">
+                    <div class="skill-card-icon"><i class="fas fa-comments"></i></div>
+                    <span class="skill-card-name">Communication</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-project-diagram"></i> Projects</span>
+                <h2 class="section-title">What I've Built</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <img src="cultural_etiquette.png" alt="Cultural Etiquette Guide Platform">
+                        <div class="project-overlay">
+                            <span class="project-tag">Web App</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Cultural Etiquette Guide</h3>
+                        <p class="project-subtitle">Web-based Cultural Etiquette Platform</p>
+                        <p class="project-description">Built a web-based platform providing country-wise etiquette guidelines helping users understand cultural norms, greetings, dress codes, and social behavior. Integrated Google API for an interactive world map with responsive UI.</p>
+                        <div class="project-tech">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image">
+                        <img src="cpu_scheduling.png" alt="CPU Scheduling Simulator">
+                        <div class="project-overlay">
+                            <span class="project-tag">Simulator</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">CPU Scheduling Simulator</h3>
+                        <p class="project-subtitle">Web-based CPU Scheduling Tool</p>
+                        <p class="project-description">Developed a web-based simulator implementing CPU scheduling algorithms including FCFS, SJF, Priority, and Round Robin. Features Gantt chart visualization and real-time calculation of waiting time and turnaround time.</p>
+                        <div class="project-tech">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Algorithms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section certificates">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-certificate"></i> Certificates</span>
+                <h2 class="section-title">My Credentials</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="certificates-grid">
+                <div class="cert-card animate-on-scroll" onclick="openCertModal('cert_web_design.png', 'Responsive Web Design Certificate')">
+                    <div class="cert-image">
+                        <img src="cert_web_design.png" alt="Responsive Web Design Certificate">
+                        <div class="cert-badge">2023</div>
+                        <div class="cert-zoom-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">Responsive Web Design</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> freeCodeCamp</p>
+                        <ul class="cert-detail-list">
+                            <li>Comprehensive 300-hour certification covering HTML5, CSS Grid, and Flexbox.</li>
+                            <li>Applied accessibility best practices and responsive design principles.</li>
+                            <li>Built and deployed multiple mobile-friendly responsive web projects.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="cert-card animate-on-scroll" onclick="openCertModal('cert_oop.png', 'Object Oriented Programming Certificate')">
+                    <div class="cert-image">
+                        <img src="cert_oop.png" alt="Object Oriented Programming Certificate">
+                        <div class="cert-badge">72 hrs</div>
+                        <div class="cert-zoom-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">Object Oriented Programming</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> iamneo / LPU</p>
+                        <ul class="cert-detail-list">
+                            <li>In-depth 72-hour course covering core OOP concepts and design.</li>
+                            <li>Mastered inheritance, polymorphism, encapsulation, and abstraction.</li>
+                            <li>Developed robust, modular applications demonstrating clean code architecture.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="cert-card animate-on-scroll" onclick="openCertModal('cert_dsa.png', 'Data Structures and Algorithms Certificate')">
+                    <div class="cert-image">
+                        <img src="cert_dsa.png" alt="Data Structures and Algorithms Certificate">
+                        <div class="cert-badge">72 hrs</div>
+                        <div class="cert-zoom-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">Data Structures &amp; Algorithms</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> iamneo / LPU</p>
+                        <ul class="cert-detail-list">
+                            <li>Comprehensive 72-hour training on complex data structures.</li>
+                            <li>Proficient in arrays, linked lists, trees, graphs, and dynamic programming.</li>
+                            <li>Analyzed algorithm time/space complexity to optimize execution speed.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="cert-card animate-on-scroll" onclick="openCertModal('cert_cpp.png', 'C++ Programming OOPs and DSA Certificate')">
+                    <div class="cert-image">
+                        <img src="cert_cpp.png" alt="C++ Programming OOPs and DSA Certificate">
+                        <div class="cert-badge">35+ hrs</div>
+                        <div class="cert-zoom-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">C++ Programming, OOPs &amp; DSA</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> CSE Pathshala</p>
+                        <ul class="cert-detail-list">
+                            <li>Intensive 35+ hours live summer training covering C++ fundamentals.</li>
+                            <li>Bridged object-oriented design patterns with data structure implementations.</li>
+                            <li>Successfully completed all assigned problem-solving tasks and final assessments.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section achievements">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-trophy"></i> Achievements</span>
+                <h2 class="section-title">Milestones</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card animate-on-scroll">
+                    <div class="achievement-icon"><i class="fab fa-aws"></i></div>
+                    <h3>AWS Cloud Fundamentals Workshop</h3>
+                    <p>Hands-on training covering core AWS services including EC2, S3, IAM, Lambda, and VPC. Gained practical experience in cloud infrastructure deployment and management.</p>
+                    <div class="achievement-tags">
+                        <span>EC2</span><span>S3</span><span>IAM</span><span>Lambda</span><span>VPC</span>
+                    </div>
+                </div>
+                <div class="achievement-card animate-on-scroll">
+                    <div class="achievement-icon"><i class="fas fa-code"></i></div>
+                    <h3>Code-A-Hunt Web Hackathon</h3>
+                    <p>Received Certificate of Appreciation for outstanding participation and problem-solving abilities in a competitive web development hackathon.</p>
+                    <div class="achievement-tags">
+                        <span>Hackathon</span><span>Web Dev</span><span>Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-paper-plane"></i> Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-divider"></div>
+            </div>
+            <p class="contact-subtitle animate-on-scroll">Have a project in mind or want to collaborate? Feel free to reach out!</p>
+            <div class="contact-grid">
+                <a href="mailto:sahilmahto73240@gmail.com" class="contact-card animate-on-scroll" id="contact-email">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p>sahilmahto73240@gmail.com</p>
+                </a>
+                <a href="tel:+917324020489" class="contact-card animate-on-scroll" id="contact-phone">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3>Phone</h3>
+                    <p>+91 7324020489</p>
+                </a>
+                <a href="https://www.linkedin.com/in/sahil-raj-68643828a/" target="_blank" rel="noopener noreferrer" class="contact-card animate-on-scroll" id="contact-linkedin">
+                    <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>sahil-raj-68643828a</p>
+                </a>
+                <a href="https://github.com/SahilMahto" target="_blank" rel="noopener noreferrer" class="contact-card animate-on-scroll" id="contact-github">
+                    <div class="contact-icon"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <p>SahilMahto</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Sahil Raj. Designed with <i class="fas fa-heart" style="color:#ff6b6b"></i> and passion for the cloud.</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/sahil-raj-68643828a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/SahilMahto" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:sahilmahto73240@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="modal">
+        <span class="modal-close" onclick="closeCertModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+</body>
+</html>
